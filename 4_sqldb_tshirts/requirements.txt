@@ -1,5 +1,6 @@
 langchain-google-genai
 python-dotenv
+cryptography
 streamlit
 tiktoken
 faiss-cpu
